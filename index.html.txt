@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ZYNX Script Shop</title>
+</head>
+
+<body style="background:black;color:white;text-align:center;">
+
+<h1>ZYNX Script Shop</h1>
+<p>ร้านขายสคริปเกม</p>
+
+<h2>Free Fire Script</h2>
+
+<div>
+<h3>Script Headshot</h3>
+<p>ราคา 50 บาท</p>
+<button>ซื้อสินค้า</button>
+</div>
+
+<div>
+<h3>Script Aimlock</h3>
+<p>ราคา 100 บาท</p>
+<button>ซื้อสินค้า</button>
+</div>
+
+</body>
+</html>
